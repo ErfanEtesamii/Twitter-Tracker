@@ -4,4 +4,3 @@ google-auth
 selenium
 requests
 python-dotenv
-pydantic

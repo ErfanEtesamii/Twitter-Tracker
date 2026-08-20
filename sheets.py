@@ -1,11 +1,14 @@
+"""Thin wrapper around gspread with retries on every network call."""
 import gspread
 from google.oauth2.service_account import Credentials
+
 from utils import retry
 
 SCOPES = [
     "https://www.googleapis.com/auth/spreadsheets",
-    "https://www.googleapis.com/auth/drive"
+    "https://www.googleapis.com/auth/drive",
 ]
+
 
 class SheetsClient:
     def __init__(self, creds_path):
